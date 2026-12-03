@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260">
+  <rect width="480" height="260" rx="12" fill="#0a0f0a" stroke="#1f3a24"/>
+  <text x="24" y="40" font-family="JetBrains Mono, monospace" font-size="13" fill="#39ff14">&gt; anycubic-mcp</text>
+  <g fill="#22d3ee">
+    <rect x="40" y="70" width="120" height="10"/>
+    <rect x="40" y="80" width="10" height="100"/>
+    <rect x="150" y="80" width="10" height="100"/>
+    <rect x="50" y="160" width="100" height="10"/>
+    <rect x="80" y="90" width="20" height="10"/>
+    <rect x="85" y="100" width="10" height="10"/>
+  </g>
+  <text x="190" y="90" font-family="JetBrains Mono, monospace" font-size="26" font-weight="700" fill="#f3f6f3">Anycubic MCP</text>
+  <text x="190" y="120" font-family="JetBrains Mono, monospace" font-size="14" fill="#9fb3a3">119 tools · slicer · printer · CAD</text>
+  <text x="190" y="150" font-family="JetBrains Mono, monospace" font-size="14" fill="#9fb3a3">read-only by default · local-first</text>
+  <g font-family="JetBrains Mono, monospace" font-size="12" fill="#0a0f0a">
+    <rect x="190" y="180" width="76" height="24" rx="12" fill="#a855f7"/><text x="228" y="196" text-anchor="middle">Python</text>
+    <rect x="276" y="180" width="56" height="24" rx="12" fill="#22d3ee"/><text x="304" y="196" text-anchor="middle">MCP</text>
+    <rect x="342" y="180" width="56" height="24" rx="12" fill="#39ff14"/><text x="370" y="196" text-anchor="middle">MIT</text>
+  </g>
+  <text x="24" y="230" font-family="JetBrains Mono, monospace" font-size="12" fill="#7d8c7d">arcane-d7 / anycubic-mcp</text>
+</svg>
